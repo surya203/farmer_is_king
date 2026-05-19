@@ -1,0 +1,442 @@
+{
+  "crops": [
+    {
+      "crop": "rice",
+      "display_name": "Rice",
+      "stages": [
+        "Nursery",
+        "Transplanting",
+        "Vegetative / Tillering",
+        "Panicle Initiation",
+        "Flowering",
+        "Grain Filling",
+        "Harvest"
+      ],
+      "ideal_soil": ["clay loam", "loamy", "alluvial", "silt loam"],
+      "water_needs": "Maintain 2-5 cm standing water during vegetative and tillering; shallow water at flowering; drain 7-10 days before harvest.",
+      "common_diseases": [
+        {
+          "name": "Brown Spot (Helminthosporium)",
+          "symptoms": ["brown lesions", "brown spots", "yellowing leaves", "oval spots on leaves"],
+          "organic_solution": [
+            "Neem oil spray (2-3 ml/L) weekly",
+            "Trichoderma seed treatment",
+            "Balanced NPK; avoid excess nitrogen",
+            "Improve field drainage"
+          ],
+          "chemical_reduction": "Use fungicides only if >30% leaf area affected; prefer azoxystrobin or tricyclazole at label dose once, then monitor."
+        },
+        {
+          "name": "Blast (Pyricularia)",
+          "symptoms": ["diamond shaped lesions", "neck blast", "panicle blanking", "gray-green spots"],
+          "organic_solution": [
+            "Silicon-rich amendments (rice husk ash)",
+            "Reduce dense planting",
+            "Pseudomonas fluorescens spray",
+            "Avoid excess nitrogen"
+          ],
+          "chemical_reduction": "Tricyclazole or isoprothiolane only at early infection; never spray during peak flowering."
+        },
+        {
+          "name": "Stem Borer",
+          "symptoms": ["dead heart", "white ear", "holes in stem", "wilting tillers"],
+          "organic_solution": [
+            "Pheromone traps",
+            "Light traps at night",
+            "Release Trichogramma cards",
+            "Remove and destroy affected tillers"
+          ],
+          "chemical_reduction": "Chlorantraniliprole only if ETL crossed; prefer IPM with traps first."
+        }
+      ],
+      "monthly_activities": {
+        "Nursery": ["Treat seeds with Trichoderma", "Maintain thin seedlings", "Harden seedlings before transplant"],
+        "Vegetative / Tillering": ["Split nitrogen application", "Weed management", "Monitor leaf folder and stem borer"],
+        "Flowering": ["Maintain shallow water", "No broad-spectrum pesticide spray", "Scout for blast on neck"],
+        "Grain Filling": ["Reduce irrigation gradually", "Bird netting if needed", "Monitor grain discoloration"]
+      },
+      "soil_improvements": [
+        "Green manure (dhaincha/sunhemp) before transplant",
+        "Well-decomposed FYM 5-10 t/ha",
+        "Maintain pH 5.5-6.5 for most varieties",
+        "Zinc sulphate if soils are deficient"
+      ],
+      "daily_tips": [
+        "Scout field edges daily for pest hotspots",
+        "Check water level in paddy plots",
+        "Record fertilizer and spray dates"
+      ]
+    },
+    {
+      "crop": "tomato",
+      "display_name": "Tomato",
+      "stages": [
+        "Seedling",
+        "Transplanting",
+        "Vegetative",
+        "Flowering",
+        "Fruit Set",
+        "Fruit Ripening",
+        "Harvest"
+      ],
+      "ideal_soil": ["loamy", "sandy loam", "well-drained red soil"],
+      "water_needs": "Drip preferred; avoid wet foliage. 25-40 mm/week depending on stage; reduce at ripening to improve flavor.",
+      "common_diseases": [
+        {
+          "name": "Early Blight",
+          "symptoms": ["brown concentric rings", "yellowing lower leaves", "leaf drop"],
+          "organic_solution": [
+            "Remove infected lower leaves",
+            "Copper oxychloride (organic-approved formulations) sparingly",
+            "Mulch to prevent soil splash",
+            "Crop rotation"
+          ],
+          "chemical_reduction": "Chlorothalonil only if spreading fast; rotate with azoxystrobin; max 2 sprays per season."
+        },
+        {
+          "name": "Leaf Curl Virus",
+          "symptoms": ["upward curling", "stunted growth", "yellow mosaic", "thick leaves"],
+          "organic_solution": [
+            "Control whitefly with yellow sticky traps",
+            "Remove infected plants early",
+            "Use virus-free seedlings",
+            "Neem oil on whitefly"
+          ],
+          "chemical_reduction": "No cure for virus; avoid unnecessary insecticide sprays that kill beneficials."
+        },
+        {
+          "name": "Fruit Borer",
+          "symptoms": ["holes in fruits", "rotting fruits", "entry holes with frass"],
+          "organic_solution": [
+            "Pheromone traps for Helicoverpa",
+            "Hand-pick damaged fruits",
+            "Bt spray at early fruit set",
+            "Bird perches in field"
+          ],
+          "chemical_reduction": "Emamectin benzoate only at ETL; prefer Bt and traps first."
+        }
+      ],
+      "monthly_activities": {
+        "Flowering": ["Stake plants", "Calcium spray if blossom end rot risk", "Avoid water stress"],
+        "Fruit Set": ["Regular drip scheduling", "Monitor borers", "Prune suckers if indeterminate"],
+        "Harvest": ["Harvest in cool morning", "Grade fruits", "Remove crop residues after season"]
+      },
+      "soil_improvements": [
+        "Add compost 20-25 t/ha before planting",
+        "pH 6.0-6.8 ideal",
+        "Calcium and boron for fruit quality",
+        "Raised beds for drainage"
+      ],
+      "daily_tips": [
+        "Inspect underside of leaves for whitefly",
+        "Check drip emitters for clogging",
+        "Remove fallen infected leaves from field"
+      ]
+    },
+    {
+      "crop": "brinjal",
+      "display_name": "Brinjal",
+      "stages": [
+        "Seedling",
+        "Transplanting",
+        "Vegetative",
+        "Flowering",
+        "Fruit Development",
+        "Harvest"
+      ],
+      "ideal_soil": ["loamy", "clay loam", "well-drained"],
+      "water_needs": "Regular irrigation; avoid waterlogging. Drip 3-4 times/week in dry season.",
+      "common_diseases": [
+        {
+          "name": "Little Leaf / Phytoplasma",
+          "symptoms": ["small leaves", "bushy appearance", "no fruit set", "yellowing"],
+          "organic_solution": [
+            "Control leafhopper vectors with neem",
+            "Remove infected plants",
+            "Use healthy seedlings",
+            "Weed host plants around field"
+          ],
+          "chemical_reduction": "Focus on vector control; systemic insecticides only as last resort."
+        },
+        {
+          "name": "Shoot and Fruit Borer",
+          "symptoms": ["wilting shoots", "holes in fruits", "dropping fruits"],
+          "organic_solution": [
+            "Remove and destroy infested shoots/fruits",
+            "Pheromone traps",
+            "Bt spray at flowering",
+            "Bagging fruits where feasible"
+          ],
+          "chemical_reduction": "Emamectin at label dose only when >5% fruits infested."
+        },
+        {
+          "name": "Phomopsis Blight",
+          "symptoms": ["dark spots on fruits", "stem cankers", "fruit rot"],
+          "organic_solution": [
+            "Crop rotation",
+            "Trichoderma soil application",
+            "Avoid overhead irrigation",
+            "Sanitize tools"
+          ],
+          "chemical_reduction": "Mancozeb only preventively in humid weather; limit sprays."
+        }
+      ],
+      "monthly_activities": {
+        "Flowering": ["Apply potash for fruit set", "Install pheromone traps", "Scout for borers daily"],
+        "Harvest": ["Harvest at glossy stage", "Regular picking encourages yield"]
+      },
+      "soil_improvements": [
+        "FYM 15-20 t/ha",
+        "Well-drained raised beds",
+        "Micronutrient spray if leaf yellowing between veins"
+      ],
+      "daily_tips": [
+        "Check growing tips for borer damage",
+        "Maintain mulch to conserve moisture"
+      ]
+    },
+    {
+      "crop": "chilli",
+      "display_name": "Chilli",
+      "stages": [
+        "Seedling",
+        "Transplanting",
+        "Vegetative",
+        "Flowering",
+        "Fruit Development",
+        "Harvest"
+      ],
+      "ideal_soil": ["black soil", "red soil", "well-drained loam"],
+      "water_needs": "Moderate; over-irrigation causes flower drop. Drip irrigation preferred.",
+      "common_diseases": [
+        {
+          "name": "Anthracnose",
+          "symptoms": ["sunken spots on fruits", "fruit rot", "circular lesions on leaves"],
+          "organic_solution": [
+            "Remove infected fruits",
+            "Neem + garlic extract spray",
+            "Proper spacing for airflow",
+            "Seed treatment with Trichoderma"
+          ],
+          "chemical_reduction": "Copper fungicides sparingly; azoxystrobin if severe."
+        },
+        {
+          "name": "Thrips / Mites",
+          "symptoms": ["silvering leaves", "curling", "scars on fruits", "stunted growth"],
+          "organic_solution": [
+            "Blue sticky traps",
+            "Neem oil 2%",
+            "Predatory mites where available",
+            "Avoid broad-spectrum sprays"
+          ],
+          "chemical_reduction": "Spiromesifen or abamectin only at confirmed high population."
+        },
+        {
+          "name": "Leaf Curl Virus",
+          "symptoms": ["leaf curling", "stunted plants", "reduced yield"],
+          "organic_solution": [
+            "Thrips control with traps and neem",
+            "Roguing infected plants",
+            "Reflective mulch"
+          ],
+          "chemical_reduction": "No direct virus cure; minimize thrips with IPM."
+        }
+      ],
+      "monthly_activities": {
+        "Flowering": ["Avoid nitrogen excess", "Calcium spray if tip burn", "Monitor thrips"],
+        "Harvest": ["Pick at right color stage for market", "Dry fruits properly if storing"]
+      },
+      "soil_improvements": [
+        "Compost 10-15 t/ha",
+        "pH 6.0-7.0",
+        "Phosphorus at transplant for root growth"
+      ],
+      "daily_tips": [
+        "Scout flowers for thrips",
+        "Do not work field when plants are wet"
+      ]
+    },
+    {
+      "crop": "onion",
+      "display_name": "Onion",
+      "stages": [
+        "Nursery",
+        "Transplanting",
+        "Vegetative (Bulb Formation)",
+        "Maturity",
+        "Harvest / Curing"
+      ],
+      "ideal_soil": ["loamy", "sandy loam", "well-drained"],
+      "water_needs": "Light frequent irrigation early; reduce at bulb maturity to prevent rotting.",
+      "common_diseases": [
+        {
+          "name": "Purple Blotch",
+          "symptoms": ["purple lesions on leaves", "yellowing", "neck rot"],
+          "organic_solution": [
+            "Wider spacing",
+            "Neem oil spray",
+            "Remove infected leaves",
+            "Avoid overhead irrigation"
+          ],
+          "chemical_reduction": "Mancozeb only in prolonged humid conditions."
+        },
+        {
+          "name": "Thrips",
+          "symptoms": ["silvery streaks", "deformed bulbs", "scarring"],
+          "organic_solution": [
+            "Reflective mulch",
+            "Neem oil",
+            "Onion trap crops at border",
+            "Irrigate to reduce thrips"
+          ],
+          "chemical_reduction": "Fipronil or spinosad only at ETL."
+        },
+        {
+          "name": "Stemphylium Blight",
+          "symptoms": ["brown leaf tips", "blight spreading", "bulb shrinkage"],
+          "organic_solution": [
+            "Resistant varieties if available",
+            "Balanced fertilization",
+            "Field sanitation"
+          ],
+          "chemical_reduction": "Protectant fungicides only when weather favors disease."
+        }
+      ],
+      "monthly_activities": {
+        "Vegetative (Bulb Formation)": ["Top-dress nitrogen carefully", "Weed control critical", "Monitor thrips"],
+        "Harvest / Curing": ["Stop irrigation before harvest", "Cure bulbs in shade with airflow"]
+      },
+      "soil_improvements": [
+        "Well-decomposed FYM",
+        "Avoid fresh manure (thrips risk)",
+        "Sulphur improves pungency"
+      ],
+      "daily_tips": [
+        "Keep field weed-free in first 45 days",
+        "Do not over-irrigate at maturity"
+      ]
+    },
+    {
+      "crop": "potato",
+      "display_name": "Potato",
+      "stages": [
+        "Seed Treatment",
+        "Planting",
+        "Sprouting",
+        "Tuber Initiation",
+        "Tuber Bulking",
+        "Maturity",
+        "Harvest"
+      ],
+      "ideal_soil": ["sandy loam", "loamy", "well-drained"],
+      "water_needs": "Critical at tuber initiation and bulking; 25-30 mm/week; avoid waterlogging.",
+      "common_diseases": [
+        {
+          "name": "Late Blight",
+          "symptoms": ["water-soaked lesions", "white mold underside", "rapid leaf death", "tuber rot"],
+          "organic_solution": [
+            "Certified disease-free seed tubers",
+            "Copper-based protectants early",
+            "Wider ridges for drainage",
+            "Destroy volunteer plants"
+          ],
+          "chemical_reduction": "Metalaxyl + mancozeb only at first sign in humid weather; rotate modes of action."
+        },
+        {
+          "name": "Early Blight",
+          "symptoms": ["brown spots with rings", "lower leaf yellowing"],
+          "organic_solution": [
+            "Crop rotation (3-4 years)",
+            "Remove infected debris",
+            "Balanced nutrition"
+          ],
+          "chemical_reduction": "Chlorothalonil preventively only in high-risk blocks."
+        },
+        {
+          "name": "Potato Tuber Moth",
+          "symptoms": ["holes in tubers", "mining in storage", "rotting"],
+          "organic_solution": [
+            "Proper earthing up",
+            "Harvest without leaving exposed tubers",
+            "Neem in storage",
+            "Cold storage if available"
+          ],
+          "chemical_reduction": "Minimize sprays close to harvest; focus on cultural control."
+        }
+      ],
+      "monthly_activities": {
+        "Tuber Initiation": ["Earthing up", "Adequate moisture", "Potassium application"],
+        "Harvest": ["Defoliate if recommended variety", "Harvest when skins set"]
+      },
+      "soil_improvements": [
+        "Loose friable soil for tuber shape",
+        "Organic matter 15 t/ha",
+        "pH 5.0-6.5"
+      ],
+      "daily_tips": [
+        "Scout for blight after rains",
+        "Monitor ridge moisture"
+      ]
+    },
+    {
+      "crop": "okra",
+      "display_name": "Okra",
+      "stages": [
+        "Seedling",
+        "Vegetative",
+        "Flowering",
+        "Pod Development",
+        "Harvest"
+      ],
+      "ideal_soil": ["loamy", "sandy loam", "well-drained"],
+      "water_needs": "Regular moisture especially at flowering; drought causes flower drop.",
+      "common_diseases": [
+        {
+          "name": "Yellow Vein Mosaic Virus",
+          "symptoms": ["yellow veins", "stunted growth", "fewer pods", "leaf distortion"],
+          "organic_solution": [
+            "Control whitefly",
+            "Remove infected plants",
+            "Resistant varieties",
+            "Neem oil on vectors"
+          ],
+          "chemical_reduction": "No chemical cure; vector IPM only."
+        },
+        {
+          "name": "Fruit Borer",
+          "symptoms": ["holes in pods", "dropping buds", "frass on pods"],
+          "organic_solution": [
+            "Hand-pick infested pods",
+            "Bt spray",
+            "Pheromone traps",
+            "Harvest frequently"
+          ],
+          "chemical_reduction": "Emamectin only if >10% pods damaged."
+        },
+        {
+          "name": "Powdery Mildew",
+          "symptoms": ["white powder on leaves", "leaf curling", "reduced photosynthesis"],
+          "organic_solution": [
+            "Milk spray (1:9 with water) as mild option",
+            "Sulfur dust in dry weather",
+            "Improve airflow"
+          ],
+          "chemical_reduction": "Triadimefon only if widespread."
+        }
+      ],
+      "monthly_activities": {
+        "Flowering": ["Light irrigation daily in heat", "Harvest every 2-3 days"],
+        "Harvest": ["Pick pods at 5-7 cm for tenderness", "Regular picking extends season"]
+      },
+      "soil_improvements": [
+        "FYM 10-15 t/ha",
+        "Add phosphorus at sowing",
+        "Warm soil for germination (>20°C)"
+      ],
+      "daily_tips": [
+        "Harvest young pods to reduce pest buildup",
+        "Watch for whitefly on new growth"
+      ]
+    }
+  ]
+}

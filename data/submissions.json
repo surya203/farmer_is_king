@@ -1,0 +1,28 @@
+{
+  "records": [
+    {
+      "id": "jai_surya_20260519_195449_d20510",
+      "user_id": "jai_surya",
+      "farmer_name": "Jai Surya",
+      "date": "2026-05-19",
+      "time": "19:54:49",
+      "input": {
+        "farmer_name": "Jai Surya",
+        "crop_type": "Rice",
+        "crop_stage": "Harvest",
+        "soil_type": "Clay Loam",
+        "location": "Hyderabad, Telangana",
+        "irrigation_method": "Sprinkler",
+        "water_frequency": "Daily",
+        "symptoms": "spindle-shaped leaf spots",
+        "fertilizers_used": "Urea",
+        "pesticides_used": "Neem oil"
+      },
+      "recommendations": "## Crop Health Summary\nJai Surya's rice crop is currently at the harvest stage, with spindle-shaped leaf spots observed. The crop is grown in clay loam soil, which is an ideal soil type for rice. The farmer has been using urea as a fertilizer and neem oil as a pesticide. The irrigation method used is sprinkler, with daily watering.\n\n## Possible Issues\nBased on the symptoms and crop stage, the possible issues are Blast (Pyricularia) and Brown Spot (Helminthosporium). However, the symptoms described as spindle-shaped leaf spots do not exactly match the typical symptoms of either disease. It is essential to monitor the crop closely to determine the exact cause of the issue.\n\n## Organic/Natural Suggestions\nTo manage the potential disease issue, Jai Surya can consider the following organic suggestions:\n- Apply silicon-rich amendments like rice husk ash to the soil to help the crop develop resistance to diseases.\n- Reduce dense planting in future crops to improve air circulation and reduce the risk of disease spread.\n- Use Pseudomonas fluorescens spray to control Blast (Pyricularia) if the disease is confirmed.\n- Continue using neem oil spray (2-3 ml/L) weekly to manage Brown Spot (Helminthosporium).\n- Ensure balanced NPK fertilization and avoid excess nitrogen application.\n\n## Chemical Reduction Advice\nIf the disease issue persists and chemical intervention is necessary, Jai Surya should consider the following:\n- For Blast (Pyricularia), use Tricyclazole or isoprothiolane only at early infection and never during peak flowering.\n- For Brown Spot (Helminthosporium), use fungicides like azoxystrobin or tricyclazole at label dose only if more than 30% of the leaf area is affected.\n\n## Soil Improvements\nTo improve soil health, Jai Surya can consider the following:\n- Apply well-decomposed FYM (5-10 t/ha) to the soil before the next cropping season.\n- Maintain a soil pH between 5.5 and 6.5 for most rice varieties.\n- Consider applying zinc sulphate if the soil is deficient in zinc.\n\n## Watering Advice\nSince the crop is at the harvest stage, Jai Surya should reduce irrigation gradually. It is essential to drain the field 7-10 days before harvest to facilitate drying and reduce the risk of disease.\n\n## Daily/Monthly Maintenance Schedule\nAt the harvest stage, Jai Surya should focus on the following daily and monthly maintenance tasks:\n- Daily: Scout the field edges for pest hotspots, check the water level in the paddy plots, and record any observations or interventions.\n- Monthly: Monitor the crop for any signs of disease or pest infestation and take corrective action as needed.\n\n## Immediate Actions\nJai Surya should immediately:\n- Reduce irrigation to facilitate drying and reduce the risk of disease.\n- Scout the field to determine the exact cause of the spindle-shaped leaf spots and take corrective action accordingly.\n- Continue using neem oil spray (2-3 ml/L) weekly to manage potential disease issues.\n\nDisclaimer: This advisory is for general guidance only, and local agriculture officers should be consulted before taking any chemical control measures to ensure compliance with local regulations and to minimize environmental impact.",
+      "kb_matches": [
+        "Blast (Pyricularia)",
+        "Brown Spot (Helminthosporium)"
+      ]
+    }
+  ]
+}
